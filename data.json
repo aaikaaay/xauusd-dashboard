@@ -1,0 +1,44 @@
+{
+  "timestamp": "23:41:05",
+  "price": 4678.245,
+  "bid": 4677.745,
+  "ask": 4678.745,
+  "spread": 0.5,
+  "change": -214.96,
+  "changePercent": -4.393,
+  "signal": "WAIT",
+  "rsi": 50,
+  "macd": {
+    "value": 0,
+    "signal": 0
+  },
+  "ema9": 4678.245,
+  "ema21": 4678.245,
+  "ema50": 4678.245,
+  "momentum": 0,
+  "levels": {
+    "pivot": 4666.5017136331435,
+    "r1": 4690.662688058674,
+    "r2": 4703.080376117348,
+    "r3": 4727.2413505428785,
+    "s1": 4654.084025574469,
+    "s2": 4629.923051148939,
+    "s3": 4617.505363090264
+  },
+  "tf1m": {
+    "rsi": 50,
+    "macd": 0,
+    "emaSignal": "↓",
+    "signal": "WAIT"
+  },
+  "tf5m": {
+    "rsi": 50,
+    "macd": 0,
+    "emaSignal": "↓",
+    "signal": "WAIT"
+  },
+  "signalHistory": [],
+  "dataSource": "goldprice.org",
+  "isLive": true,
+  "marketTime": "Feb 2nd 2026, 02:40:56 pm NY"
+}
